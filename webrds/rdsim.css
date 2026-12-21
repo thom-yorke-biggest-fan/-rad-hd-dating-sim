@@ -1,0 +1,46 @@
+body{
+background-image : url("img/bgmain.png");
+background-position :center ;
+background-size : cover ;
+}
+
+#title {
+		display : flex ;
+		justify-content :center ;
+		font-size :  7vw ;
+		background-image : url("img/titlebg.webp");
+		background-position :center ;
+		transform
+
+}
+
+#main {
+		background-color : #EE9EC0;
+		border-color :#726A97 ;
+		color : #752158;
+		font-weight : bold;
+		font-size : 1.5vw;
+		margin-left : 8vw;
+		margin-right : 8vw;
+		border-style : solid ;
+		border-width : 2vw;
+		padding : 0.5vw;
+
+}
+.ads {
+       max-width : 100% ;
+	   height :auto ; 
+}
+.divider {
+		display :flex;
+		justify-content : center ;
+		font-size : 1vw ;
+        color:grey; 
+}
+
+#comments {
+       color : #7A1925 ; 
+	   font-size :6vw;
+	   border-style : solid;
+	   border-color : #7A1925 ;
+}
