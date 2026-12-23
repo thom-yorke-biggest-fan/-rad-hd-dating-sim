@@ -2,6 +2,8 @@ first scene is thom with the band
 
 and then colin introduces jonny to the band 
 
+thom-meeting-jonnny(1).svg for the thingies
+
 thom says , hii jonny
 
 and jonny is lil shy and he takes time to say hi , 
@@ -9,7 +11,7 @@ and jonny is lil shy and he takes time to say hi ,
 
  thom meets him and there he is playing the keyboard
 
- thom  says and see flowchart (thom 1st meeting jonny) for more info
+ thom  says and see flowchart (thom-meeting-jonny(1).svg) for more info
 
  ed : we should finish this song , it will get late soon 
 
@@ -20,6 +22,7 @@ and jonny is lil shy and he takes time to say hi ,
 phill : wait , we arent ?
  
  everyone : laughs*
+
 
 
 
