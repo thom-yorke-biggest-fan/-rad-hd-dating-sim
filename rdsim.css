@@ -10,7 +10,7 @@ background-size : cover ;
 		font-size :  7vw ;
 		background-image : url("webrds/img/titlebg.webp");
 		background-position :center ;
-		transform
+		background-size :contain ;
 
 }
 
