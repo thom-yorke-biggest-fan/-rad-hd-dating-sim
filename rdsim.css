@@ -8,8 +8,7 @@ background-size : cover ;
 #title {
 		display : flex;
 		align-items : center ;
-		margin-top :0px;
-		margin-bottom; 0px;
+		margin : 0px 0px 0px ;
 		height : 18vw ;
 		display : flex ;
 		justify-content :center ;
