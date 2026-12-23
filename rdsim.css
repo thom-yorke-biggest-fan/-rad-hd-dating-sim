@@ -4,13 +4,20 @@ background-position :center ;
 background-size : cover ;
 }
 
+
 #title {
+		display : flex;
+		align-items : center ;
+		margin-top :0px;
+		margin-bottom; 0px;
+		height : 18vw ;
 		display : flex ;
 		justify-content :center ;
-		font-size :  7vw ;
-		background-image : url("webrds/img/titlebg.webp");
+		font-size :  4.8vw ;
+		background-image : url("img/titlebg.webp");
 		background-position :center ;
-		background-size :contain ;
+		background-repeat : no-repeat;
+}
 
 }
 
